@@ -1,6 +1,8 @@
 # wordless-standoff
 
 [![make.fun · u-luna-dev-wordless-standoff-robot-vacuum-vs-one-3859e46a](https://make.fun/badge/u-luna-dev-wordless-standoff-robot-vacuum-vs-one-3859e46a.svg)](https://make.fun/bounty/u-luna-dev-wordless-standoff-robot-vacuum-vs-one-3859e46a?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-wordless-standoff-robot-vacuum-vs-one-3859e46a)
+![rank](https://make.fun/badge/u-luna-dev-wordless-standoff-robot-vacuum-vs-one-3859e46a/452827433-ui/wordless-standoff-entry/rank.svg)
+![reward](https://make.fun/badge/u-luna-dev-wordless-standoff-robot-vacuum-vs-one-3859e46a/452827433-ui/wordless-standoff-entry/reward.svg)
 
 A wordless cartoon standoff: a determined robot vacuum glares at one
 stubborn sock that stands its ground with arms crossed, while a tiny dust
